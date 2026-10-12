@@ -1,23 +1,26 @@
-#create an employee class using inheritance
+
+# Create an employee class using inheritance
+
 class employee:
-    def __init__(self, name, salary):
+    def __init__(self, name, salary, department):
         self.name = name
         self.salary = salary
+        self.department = department
+
     def display(self):
-        print ("Employee name", self.name)
-        print("salary",self.salary)
+        print("Name:", self.name)
+        print("Salary:", self.salary)
+        print("Department:", self.department)
+
 
 class manager(employee):
     def __init__(self, name, salary, department):
-        super().__init__(name, salary)
-        self.department = department
-
-    def display_details(self):
-        self.display()
-        print("Department", self.department)    
+        super().__init__(name, salary, department)
 
 
+m1 = manager("rahul", 5000, "IT")
+e1 = employee("heesan", 1000000, "UPPER-LEVEL")
 
-m1 = manager("rahul",5000, "IT")
-
-m1.display_details()
+m1.display()
+print()
+e1.display()
