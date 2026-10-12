@@ -1,0 +1,45 @@
+<!--Q1. Create an HTML feedback form (10 marks)-->>
+
+<html>
+    <head>
+        <title>
+            student feedback form
+        </title>
+    </head>
+<body>
+    <h2>feedback form </h2>
+    <form>
+        <label for="name">student name:</label>
+        <input type="text" id ="name" name="name" required>
+
+        <br><br>
+
+        <label for="feedback">feedback</label>
+        <textarea id="feedback" name="feedback" rows="4" cols="30"></textarea>  
+        <br><br>
+
+        <label for="course">select course</label>
+        <select name="course" id="course">
+            <option value="bca">bca</option>
+            <option value="ai">ai</option>
+            <option value="bsc">bsc</option>
+            <option value="mca">mca</option>
+        </select>
+        <br><br>
+        <button type="submit">sumbit feedback</button>
+    </form>
+
+    <h3>audio</h3>
+    <audio controls>
+        <source src="audio,mp3here" type="audio/mpeg">
+        your browser is not working
+    </audio>
+
+    <h3>vidoe </h3>
+    <video width="320" height="240" controls>
+        <source src="video.mp4" type="video/mp4">
+        your video is not here
+    </video>
+    
+</body>
+</html>
