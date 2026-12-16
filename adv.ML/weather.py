@@ -8,7 +8,8 @@ from sklearn.tree import DecisionTreeRegressor
 from sklearn import tree as tr
 import matplotlib.pyplot as plt
 
-df=pd.read_csv("")
+#change the "path" to your csv folder
+df = pd.read_csv(r"E:\Heesan SYBCA AI\adv.ML\weather.csv")
 
 X=df[["Evaporation","Sunshine"]]
 
